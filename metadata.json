@@ -1,0 +1,6 @@
+{
+  "name": "Arcova Real Estate Hero",
+  "description": "A beautifully crafted, high-end real estate hero section in a modern light-themed aesthetic inspired by Arcova Architecture, showcasing luxury spaces and design statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
